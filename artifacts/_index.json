@@ -935,6 +935,18 @@
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/7110.10EE_Chg_3_dtd_7-9-26.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
+  "https://www.faa.gov/documentLibrary/media/Order/7110.10FF_Basic_dtd_12-24-26.pdf": {
+    "sha256": "7ed1d2cb94b2adec2d6c5f2d246f5efa4ec46fa7d335376279305a0c6e50e6ac",
+    "size": 6842893,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/7110.10FF_Basic_dtd_12-24-26.pdf",
+    "filename": "7110.10FF_Basic_dtd_12-24-26.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/7110.10FF_Basic_dtd_12-24-26.pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
   "https://www.faa.gov/documentLibrary/media/Order/JO_7110.50D_Letters_of_Authorization_for_Reduced_Separation_at_Recurring_Airshows_and_Fly-Ins.pdf": {
     "sha256": "1c36ff5886c49a8b289adf27a482b94b6a5555f64028b064917af2ec883d27a1",
     "size": 413283,
@@ -1005,6 +1017,18 @@
     "content_type": "application/pdf",
     "status": "ok",
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/7110.65BB_Chg_3_dtd_7-9-26_FINAL.pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
+  "https://www.faa.gov/documentLibrary/media/Order/7110.65CC_Basic_dtd_12-24-26.pdf": {
+    "sha256": "711cb9ef8f0c8af506cb53c3bed285ca6f4b5fd9e1deef32914e7d01fcc8f257",
+    "size": 13999328,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/7110.65CC_Basic_dtd_12-24-26.pdf",
+    "filename": "7110.65CC_Basic_dtd_12-24-26.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/7110.65CC_Basic_dtd_12-24-26.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
   "https://www.faa.gov/documentLibrary/media/Order/2024-04-04_Order_JO_7110.66H_National_Beacon_Code_Allocation_Plan_(NBCAP)_FINAL.pdf": {
@@ -1223,6 +1247,18 @@
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/7210.3EE_Chg_3_dtd_7-9-26_Final.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
+  "https://www.faa.gov/documentLibrary/media/Order/7210.3FF_Bsc_dtd_12-24-26.pdf": {
+    "sha256": "0166bb7238d5b353716b2b2b8251a22786084baf4e8e25212221034c5c4a9d49",
+    "size": 9478911,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/7210.3FF_Bsc_dtd_12-24-26.pdf",
+    "filename": "7210.3FF_Bsc_dtd_12-24-26.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/7210.3FF_Bsc_dtd_12-24-26.pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
   "https://www.faa.gov/documentLibrary/media/Order/JO_7210_55G_Operational_Data_Reporting_Requirements.pdf": {
     "sha256": "7e67039f9f6193205d29c08c55b0db758b522799ac29d993848ae5fcc1af6faa",
     "size": 209918,
@@ -1367,6 +1403,18 @@
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/2023-12-18_Order_JO_7350.9GG_Location_Identifiers_FOR_DIR_SIG.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
+  "https://www.faa.gov/documentLibrary/media/Order/2026-08-14_Order_JO_7350.9HH_Location_Identifiers.pdf": {
+    "sha256": "dd7636c2803f6d3f653c36461e88c80138701c93d85c0c9fa3ff2eaa67e51861",
+    "size": 1089695,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/2026-08-14_Order_JO_7350.9HH_Location_Identifiers.pdf",
+    "filename": "2026-08-14_Order_JO_7350.9HH_Location_Identifiers.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/2026-08-14_Order_JO_7350.9HH_Location_Identifiers.pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
   "https://www.faa.gov/documentLibrary/media/Order/FAA_Order_JO_7360.1K_Aircraft_Type_Designators.pdf": {
     "sha256": "64a709bf8863e177c3daffade253aa6362519186ba807943165f68490ee0c8fe",
     "size": 11971409,
@@ -1437,6 +1485,18 @@
     "content_type": "application/pdf",
     "status": "ok",
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/7400.2R_Chg_3_dtd_7-9-26_(002).pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
+  "https://www.faa.gov/documentLibrary/media/Order/7400.2S_Bsc_dtd_12-24-26.pdf": {
+    "sha256": "d79e56594c0703bec555a2b5a991bb4a25a38460c3b6b0a4641c768f543a5260",
+    "size": 13185145,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/7400.2S_Bsc_dtd_12-24-26.pdf",
+    "filename": "7400.2S_Bsc_dtd_12-24-26.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/7400.2S_Bsc_dtd_12-24-26.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
   "https://www.faa.gov/documentLibrary/media/Order/JO_7400.10H_Long_Order_-_Final_-_signed.pdf": {
@@ -1521,6 +1581,18 @@
     "content_type": "application/pdf",
     "status": "ok",
     "final_url": "https://www.faa.gov/documentLibrary/media/Order/7610.14A_Chg2_dtd_7-9-26.pdf",
+    "discovered_from": "https://www.faa.gov/air_traffic/publications/"
+  },
+  "https://www.faa.gov/documentLibrary/media/Order/7610.14B_Basic_dtd_12-24-26.pdf": {
+    "sha256": "c47298e21ea7f1057b50ee4429e31e5c2c1bc10c6792a631d799e3463256deaf",
+    "size": 10740064,
+    "group": "FAA Handbooks",
+    "manual_type": "Pilot Handbook",
+    "local_path": "_downloads/FAA Handbooks/7610.14B_Basic_dtd_12-24-26.pdf",
+    "filename": "7610.14B_Basic_dtd_12-24-26.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Order/7610.14B_Basic_dtd_12-24-26.pdf",
     "discovered_from": "https://www.faa.gov/air_traffic/publications/"
   },
   "https://www.faa.gov/documentLibrary/media/Order/JO_7900.5E_with_Change_1.pdf": {
@@ -5745,6 +5817,18 @@
     "content_type": "application/pdf",
     "status": "ok",
     "final_url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/draft-ac-150-5200-31-aep-ind-ltr.pdf",
+    "discovered_from": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.drafts/"
+  },
+  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/draft-ac-150-5200-31D-AEP-comment-matrix.xlsx": {
+    "sha256": "9efce3d53af9a0af2f883a6f0b72cf38254a371bcfde2f9f1526e1fde11835cb",
+    "size": 33776,
+    "group": "FAA Advisory Circulars",
+    "manual_type": "Advisory Circular",
+    "local_path": "_downloads/FAA Advisory Circulars/draft-ac-150-5200-31D-AEP-comment-matrix.xlsx",
+    "filename": "draft-ac-150-5200-31D-AEP-comment-matrix.xlsx",
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "status": "ok",
+    "final_url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/draft-ac-150-5200-31D-AEP-comment-matrix.xlsx",
     "discovered_from": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.drafts/"
   },
   "https://www.vansaircraft.com/wp-content/uploads/2026/01/RV-15-Wing-Kit-Sample-Assembly-Instructions.pdf": {
@@ -12972,8 +13056,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/news/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Bulletins/list_sbs.pdf": {
-    "sha256": "46f4d874fa74809c3bd6f9cd5ae1c502800c8a984b060a01d183b152e9900c11",
-    "size": 610320,
+    "sha256": "a3bffeeb0a98ec4b23f690cdf0393835e3314acb5827b39ccd340862c0cb9324",
+    "size": 626847,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/list_sbs.pdf",
@@ -13176,8 +13260,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl18.pdf": {
-    "sha256": "f1615e12e28d32ea2629817cc61274b5a3a3a9ce690a81a439c25355b8a18b06",
-    "size": 85877,
+    "sha256": "eebd760bfca2af8ac95c97b970324e0b93621819ff668a358bc999807c006741",
+    "size": 359026,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/sl18.pdf",
@@ -13320,8 +13404,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Bulletins/sb30.pdf": {
-    "sha256": "434ff4e0b8d9f446a6a911c6132e7a65382a8536cae2b9d62ec8be8f5fcce1e8",
-    "size": 450675,
+    "sha256": "e2a7e5482ab46199bc143056c49402f4c0301dd910e5420bca3a8fbcbe8fe3ab",
+    "size": 614707,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/sb30.pdf",
@@ -13464,8 +13548,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/list_sle.pdf": {
-    "sha256": "b28ea9e7848abe68ff607f02d82fc097bd787147be8b46686cdc82c0994dc5e1",
-    "size": 414340,
+    "sha256": "45982692c2bd983dbca30053ea300202eed4fdd20cc78c7104b35f1ee9e50eed",
+    "size": 401077,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/list_sle.pdf",
@@ -13775,18 +13859,6 @@
     "final_url": "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl32.pdf",
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
-  "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl32-1.pdf": {
-    "sha256": "0854838bcee89f5f87e5ec698076d926302c5f0766706aea4a54749aa8c15eb1",
-    "size": 976643,
-    "group": "MT-Propeller",
-    "manual_type": "Propeller Manual",
-    "local_path": "_downloads/MT-Propeller/sl32-1.pdf",
-    "filename": "sl32-1.pdf",
-    "content_type": "application/pdf",
-    "status": "ok",
-    "final_url": "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl32-1.pdf",
-    "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
-  },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl32-2.pdf": {
     "sha256": "dd5a1182c5b51155f18a10ae749bf8344a47463dc93b82dcf3c0e341068ebff2",
     "size": 253836,
@@ -13980,8 +14052,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Service-Letters/sl51-1.pdf": {
-    "sha256": "e47488596a3b0b1902b5d72e48ed842f8e5d15612378bbbf1a6a6c168cb8f6cc",
-    "size": 66988,
+    "sha256": "22e1a48be1d400f1cb5224dc014f84f85b1b0375e3d0ce26fb2fdd25116a7a61",
+    "size": 158507,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/sl51-1.pdf",
@@ -14364,8 +14436,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Operation-Manuals/list_man.pdf": {
-    "sha256": "179c225bdfea24f76955f66fff52704369c5b525e22af72fc5d97a55ade6f503",
-    "size": 267908,
+    "sha256": "28e5e5d719151ae6d4df04a3bf69424b95aece96b4c8b118d8896d727ae5dac2",
+    "size": 268089,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/list_man.pdf",
@@ -14652,8 +14724,8 @@
     "discovered_from": "https://www.mt-propeller.com/mt/en/service/service-doc/"
   },
   "https://www.mt-propeller.com/userdata/Service-Documents/Operation-Manuals/e-3760.pdf": {
-    "sha256": "225751b96b0561968c8a641ba79a926df2db5081591a2f16e85852f9b46b4bbd",
-    "size": 1747494,
+    "sha256": "9bef59dbe18d996ebc65c9638fd855db7fdb6cc393535eb3ff65d884d6c02d8a",
+    "size": 1755009,
     "group": "MT-Propeller",
     "manual_type": "Propeller Manual",
     "local_path": "_downloads/MT-Propeller/e-3760.pdf",
