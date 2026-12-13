@@ -2592,8 +2592,8 @@
     "discovered_from": "https://www.faa.gov/pilots"
   },
   "https://www.faa.gov/pilots/medical_certification/media/hims-ames.docx": {
-    "sha256": "8d9686b6c6efaaaf2cb697faa392442b95f313d51f45fb4065c26c7da579a323",
-    "size": 171550,
+    "sha256": "ad6bed9e83e3a8a06d91c707a7478f951bb2217edc4880296d788a5f653d0603",
+    "size": 169412,
     "group": "FAA Handbooks",
     "manual_type": "Pilot Handbook",
     "local_path": "_downloads/FAA Handbooks/hims-ames.docx",
@@ -2604,8 +2604,8 @@
     "discovered_from": "https://www.faa.gov/pilots"
   },
   "https://www.faa.gov/pilots/medical_certification/media/hims-ames.pdf": {
-    "sha256": "22955ae3654d2308ebace84461dfb65482ea3abfaf79093d8ea78faecf67282e",
-    "size": 1241066,
+    "sha256": "7203322803470e4b82bfa95f472467695b1c9eacefcc667aa2522b262249a69f",
+    "size": 1235892,
     "group": "FAA Handbooks",
     "manual_type": "Pilot Handbook",
     "local_path": "_downloads/FAA Handbooks/hims-ames.pdf",
@@ -10859,16 +10859,16 @@
     "final_url": "https://dynonavionics.com/includes/guides/104002-000_RevA_D30_Aircraft_Flight_Manual_Supplement.pdf",
     "discovered_from": "https://dynonavionics.com/product-accessories-documentation.php"
   },
-  "https://dynonavionics.com/downloads/drawings/SV-HDX1200_Drawing.pdf": {
-    "sha256": "9dae0da7ac664a7c91d1f26c602440633b8cec724056eede258396d234fe850c",
-    "size": 404759,
+  "https://dynonavionics.com/drawings/PDF/SkyView_HDX1200_Drawing_RevB.pdf": {
+    "sha256": "4b09e3a6c58ea4480ce0bf4bdcf859d894d10ab587c8d9ccd3ff30f14ff7e74a",
+    "size": 735642,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-HDX1200_Drawing.pdf",
-    "filename": "SV-HDX1200_Drawing.pdf",
+    "local_path": "_downloads/Dynon Avionics/SkyView_HDX1200_Drawing_RevB.pdf",
+    "filename": "SkyView_HDX1200_Drawing_RevB.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/drawings/SV-HDX1200_Drawing.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SkyView_HDX1200_Drawing_RevB.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/drawings/SV-HDX1100_Drawing.PDF": {
@@ -10907,28 +10907,28 @@
     "final_url": "https://dynonavionics.com/downloads/drawings/SV-HDX1200-with-Avionics-Tray-Panel-Cut-Out.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/drawings/SV-HDX1100-with-Avionics-Tray-Panel-Cut-Out.pdf": {
-    "sha256": "a113d6ab4155aa697a0b34e8691c89ce5a408babe27c3bd10c8784521ba7c6d5",
-    "size": 120885,
+  "https://dynonavionics.com/drawings/PDF/SkyView_HDX1100_with_Avionics_Tray_Drawing_RevB.pdf": {
+    "sha256": "f3c629eb7c2812e4f55a5ad57da84a2ed1e8753ddbd9f250000ae435f19f7b7c",
+    "size": 120958,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-HDX1100-with-Avionics-Tray-Panel-Cut-Out.pdf",
-    "filename": "SV-HDX1100-with-Avionics-Tray-Panel-Cut-Out.pdf",
+    "local_path": "_downloads/Dynon Avionics/SkyView_HDX1100_with_Avionics_Tray_Drawing_RevB.pdf",
+    "filename": "SkyView_HDX1100_with_Avionics_Tray_Drawing_RevB.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/drawings/SV-HDX1100-with-Avionics-Tray-Panel-Cut-Out.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SkyView_HDX1100_with_Avionics_Tray_Drawing_RevB.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/drawings/SV-HDX800-with-Avionics-Tray-Panel-Cut-Out.pdf": {
-    "sha256": "7b9430b72989c642d7a57812ebc834522835dac92df50c097de9ce1184a49030",
-    "size": 103033,
+  "https://dynonavionics.com/drawings/PDF/SkyView_HDX800_with_Avionics_Tray_Drawing_RevB.pdf": {
+    "sha256": "4ff22e3c0a54a32ef795cd673bae6c2cd64a1ecc4ad490711a3abbbb30e267f5",
+    "size": 107371,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-HDX800-with-Avionics-Tray-Panel-Cut-Out.pdf",
-    "filename": "SV-HDX800-with-Avionics-Tray-Panel-Cut-Out.pdf",
+    "local_path": "_downloads/Dynon Avionics/SkyView_HDX800_with_Avionics_Tray_Drawing_RevB.pdf",
+    "filename": "SkyView_HDX800_with_Avionics_Tray_Drawing_RevB.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/drawings/SV-HDX800-with-Avionics-Tray-Panel-Cut-Out.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SkyView_HDX800_with_Avionics_Tray_Drawing_RevB.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/SV-D1000_Solid_Model_IGS.zip": {
@@ -10943,16 +10943,16 @@
     "final_url": "https://dynonavionics.com/downloads/SV-D1000_Solid_Model_IGS.zip",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-D1000.PDF": {
-    "sha256": "5494b8b195cb3ed49ceb1aebb51a8f3c0aaa69f5b576b66adc2929e0286e1ea9",
-    "size": 231063,
+  "https://dynonavionics.com/drawings/PDF/SV-D1000_Drawing_RevA.pdf": {
+    "sha256": "e64bd9754e83d7b777b82ee9d3de8c08844f8997c510e63ddf26a7e0468e4a6c",
+    "size": 266982,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-D1000.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-D1000.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-D1000_Drawing_RevA.pdf",
+    "filename": "SV-D1000_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-D1000.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-D1000_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/SV-D700_Solid_Model_IGS.zip": {
@@ -10967,16 +10967,16 @@
     "final_url": "https://dynonavionics.com/downloads/SV-D700_Solid_Model_IGS.zip",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-D700.PDF": {
-    "sha256": "8117ea1846f2cc509db5212c36c4807d127026cb16bdb02b2e2e66906dbdc04d",
-    "size": 219965,
+  "https://dynonavionics.com/drawings/PDF/SV-D700_Drawing_RevA.pdf": {
+    "sha256": "cfd84be419117bff6818cb70d3ab848bf250d523c5c1989f4d682b32e1321828",
+    "size": 251666,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-D700.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-D700.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-D700_Drawing_RevA.pdf",
+    "filename": "SV-D700_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-D700.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-D700_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/drawings/SV-ADSB-472.PDF": {
@@ -11039,28 +11039,28 @@
     "final_url": "https://dynonavionics.com/downloads/SV-INTERCOM-2S_Solid_Model_vertical_IGS.zip",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/SV-INTERCOM-2S_Drawing.pdf": {
-    "sha256": "91ef0d51124af377adacc515078ee38537cf283d085e59a9d9156c9d9612d10b",
-    "size": 290049,
+  "https://dynonavionics.com/drawings/PDF/SV-INTERCOM-2S_Drawing_RevA.pdf": {
+    "sha256": "273f636804ac5b03129b7b17a1edcf42b642ffabbaa6d044a4972fdc9f94526d",
+    "size": 246859,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-INTERCOM-2S_Drawing.pdf",
-    "filename": "SV-INTERCOM-2S_Drawing.pdf",
+    "local_path": "_downloads/Dynon Avionics/SV-INTERCOM-2S_Drawing_RevA.pdf",
+    "filename": "SV-INTERCOM-2S_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/SV-INTERCOM-2S_Drawing.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-INTERCOM-2S_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-KNOB-PANEL.PDF": {
-    "sha256": "2f2d0e5064399828b225e3395aca580352518e1e795f67e3672f4d9b99529221",
-    "size": 233945,
+  "https://dynonavionics.com/drawings/PDF/SV-KNOB-PANEL_Drawing_RevA.pdf": {
+    "sha256": "dc5d5454cb6d5cff0110ac00fbd97f52f61e72487a36dcedad9de973990201fc",
+    "size": 303588,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-KNOB-PANEL.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-KNOB-PANEL.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-KNOB-PANEL_Drawing_RevA.pdf",
+    "filename": "SV-KNOB-PANEL_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-KNOB-PANEL.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-KNOB-PANEL_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/SV-KNOB-PANEL_Knob_Control_Panel_Horizontal_Sand_Filled_IGS.zip": {
@@ -11075,79 +11075,31 @@
     "final_url": "https://dynonavionics.com/downloads/SV-KNOB-PANEL_Knob_Control_Panel_Horizontal_Sand_Filled_IGS.zip",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-ADAHRS-200&201.PDF": {
-    "sha256": "c9dd6b7fd13e70fa6f68c5d9cca5b2ea7b2f9ef0c6de02399ab366a2f7fb84de",
-    "size": 198119,
+  "https://dynonavionics.com/drawings/PDF/SV-ADAHRS-200_201_Drawing_RevA.pdf": {
+    "sha256": "03621b2749b9257a8ad98926a1376716f904a30186957751f5ea70541f727c7b",
+    "size": 228619,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-ADAHRS-200&201.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-ADAHRS-200&201.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-ADAHRS-200_201_Drawing_RevA.pdf",
+    "filename": "SV-ADAHRS-200_201_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-ADAHRS-200&201.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-ADAHRS-200_201_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-ARINC-429.PDF": {
-    "sha256": "48cbcd6e5366cad71891162613df5a189a349a922433e25c80e7ee045dac43e2",
-    "size": 172785,
+  "https://dynonavionics.com/drawings/PDF/SV-ARINC-429_Drawing_RevA.pdf": {
+    "sha256": "4583909cde92546b720ce7868ba7a3bbde42b4573ca1ef09dcc0eb1e5af98538",
+    "size": 201459,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-ARINC-429.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-ARINC-429.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-ARINC-429_Drawing_RevA.pdf",
+    "filename": "SV-ARINC-429_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-ARINC-429.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-ARINC-429_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-BAT-320.PDF": {
-    "sha256": "31b0a3ab2fd24654a006a298c7469d16795164dde8aa79db91dc202c8fde37fd",
-    "size": 150172,
-    "group": "Dynon Avionics",
-    "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-BAT-320.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-BAT-320.PDF",
-    "content_type": "application/pdf",
-    "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-BAT-320.PDF",
-    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
-  },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-EMS-220&221.PDF": {
-    "sha256": "87a2ed5e9135294f632d67c77fccb9abbf0be4c5353b079db8f231ab31b923cc",
-    "size": 170700,
-    "group": "Dynon Avionics",
-    "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-EMS-220&221.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-EMS-220&221.PDF",
-    "content_type": "application/pdf",
-    "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-EMS-220&221.PDF",
-    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
-  },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-MAG-236.PDF": {
-    "sha256": "fe67691f8b0e98498e83f9ad3283f44f2f3f4199c7039ef7c226bebd49fdd6a9",
-    "size": 174268,
-    "group": "Dynon Avionics",
-    "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-MAG-236.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-MAG-236.PDF",
-    "content_type": "application/pdf",
-    "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-MAG-236.PDF",
-    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
-  },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-OAT-340.PDF": {
-    "sha256": "bbafa26cfc6a75265b8bc3be0a4d0a540ef19bf40fe4249e4575b39b4afefb5d",
-    "size": 82218,
-    "group": "Dynon Avionics",
-    "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-OAT-340.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-OAT-340.PDF",
-    "content_type": "application/pdf",
-    "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-OAT-340.PDF",
-    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
-  },
-  "https://dynonavionics.com/drawings/PDF/105042-000-RevA-CUSTOMER-DRAWING-SV-XPNDR-261-SV-XPNDR-262.PDF": {
+  "https://dynonavionics.com/drawings/PDF/SV-BAT-320_Backup_Battery_Drawing_RevA.pdf": {
     "sha256": "098f0c9b97b9887741efbf74c090455024408c1d770d86a9ed41b6f926a377dd",
     "size": 6521,
     "group": "Dynon Avionics",
@@ -11156,6 +11108,54 @@
     "filename": "index.html",
     "content_type": "text/html",
     "status": "ok",
+    "final_url": "https://dynonavionics.com/",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV-EMS-220_221_Drawing_RevA.pdf": {
+    "sha256": "0c7a8eff6cf0e7a14735f4241dd8de523e73ffc253348ffde9e27ab213881b0f",
+    "size": 201601,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV-EMS-220_221_Drawing_RevA.pdf",
+    "filename": "SV-EMS-220_221_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-EMS-220_221_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV-MAG-236_Drawing_RevA.pdf": {
+    "sha256": "a91062fc3b286b16d165e583644b639b5fe9c2ca1ea885da1d2b9e4bf86be946",
+    "size": 242541,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV-MAG-236_Drawing_RevA.pdf",
+    "filename": "SV-MAG-236_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-MAG-236_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV-OAT-340_Drawing_RevA.pdf": {
+    "sha256": "9a912c41928261f4af6af727be2a6e63ea9381329bfafa368ac177cdcd5b590b",
+    "size": 86823,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV-OAT-340_Drawing_RevA.pdf",
+    "filename": "SV-OAT-340_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-OAT-340_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/105042-000-RevA-CUSTOMER-DRAWING-SV-XPNDR-261-SV-XPNDR-262.PDF": {
+    "sha256": "098f0c9b97b9887741efbf74c090455024408c1d770d86a9ed41b6f926a377dd",
+    "size": 0,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "",
+    "filename": "index.html",
+    "content_type": "text/html",
+    "status": "duplicate",
     "final_url": "https://dynonavionics.com/",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
@@ -11171,28 +11171,28 @@
     "final_url": "https://dynonavionics.com/drawings/PDF/105634-000-RevA-CUSTOMER-DRAWING-SV-XPNDR-263.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/drawings/PDF/SV-GPS-2020_GPS_Antenna_Receiver_Module_RevA.pdf": {
-    "sha256": "f8fe2fa20c6afe53033789c0aef8f653b4d7e0fe811dd0326758269298ac7291",
-    "size": 133141,
+  "https://dynonavionics.com/drawings/PDF/SV-GPS-2020_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf": {
+    "sha256": "1695b7c5b6027099ae5768b5323dcb6777f34146ab18edd385d9da62d28647c1",
+    "size": 165078,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-GPS-2020_GPS_Antenna_Receiver_Module_RevA.pdf",
-    "filename": "SV-GPS-2020_GPS_Antenna_Receiver_Module_RevA.pdf",
+    "local_path": "_downloads/Dynon Avionics/SV-GPS-2020_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
+    "filename": "SV-GPS-2020_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/drawings/PDF/SV-GPS-2020_GPS_Antenna_Receiver_Module_RevA.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-GPS-2020_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/drawings/PDF/SV-GPS-250_GPS_Antenna_Receiver_Module_RevA.pdf": {
-    "sha256": "abc118a4c7f7bddb27b0c5783cb1ffad28a63aada8fbe72d3de0047abfb25276",
-    "size": 106993,
+  "https://dynonavionics.com/drawings/PDF/SV-GPS-250_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf": {
+    "sha256": "44ff4e8fe78b480d0c1d57a4c203128b80013de35f9d91f2108e991d7844329b",
+    "size": 151216,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/SV-GPS-250_GPS_Antenna_Receiver_Module_RevA.pdf",
-    "filename": "SV-GPS-250_GPS_Antenna_Receiver_Module_RevA.pdf",
+    "local_path": "_downloads/Dynon Avionics/SV-GPS-250_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
+    "filename": "SV-GPS-250_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/drawings/PDF/SV-GPS-250_GPS_Antenna_Receiver_Module_RevA.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-GPS-250_GPS_Antenna_Receiver_Module_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/drawings/PDF/GPS_Doubler_Plate_SV-GPS-250_and_SV-GPS-2020_RevA.pdf": {
@@ -11219,40 +11219,40 @@
     "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-COM-425%20Remote%20VHF%20COM%20Module.PDF",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/drawings/Customer Drawing - SV-COM-T8.PDF": {
-    "sha256": "55469a2665e93daed3556ec1ffab120dece281404906dd5e78972cf388651fa4",
-    "size": 153937,
+  "https://dynonavionics.com/drawings/PDF/SV-COM-T8_T25_Drawing_RevA.pdf": {
+    "sha256": "424aeaddac002ec056b067cddb68562cfa53917b31c98ee52763f3abd7b042e7",
+    "size": 176318,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-COM-T8.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-COM-T8.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-COM-T8_T25_Drawing_RevA.pdf",
+    "filename": "SV-COM-T8_T25_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/drawings/Customer%20Drawing%20-%20SV-COM-T8.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-COM-T8_T25_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/drawings/PDF/104954-000-CUSTOMER-DRAWING-SV-COM-760.pdf": {
-    "sha256": "cfcf74f1b5d0dd0d62f0c558b3fb8340016fc4549f2edf05f3dc7a2db12654ef",
-    "size": 123813,
+  "https://dynonavionics.com/drawings/PDF/SV-COM-760_COM_Transceiver_Drawing_RevB.pdf": {
+    "sha256": "2cbd53363e28050e91da57e04dc4ab51ae0757a47b1023e9fb8f0839ffba59f3",
+    "size": 206309,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/104954-000-CUSTOMER-DRAWING-SV-COM-760.pdf",
-    "filename": "104954-000-CUSTOMER-DRAWING-SV-COM-760.pdf",
+    "local_path": "_downloads/Dynon Avionics/SV-COM-760_COM_Transceiver_Drawing_RevB.pdf",
+    "filename": "SV-COM-760_COM_Transceiver_Drawing_RevB.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/drawings/PDF/104954-000-CUSTOMER-DRAWING-SV-COM-760.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-COM-760_COM_Transceiver_Drawing_RevB.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV-AP-PANEL.PDF": {
-    "sha256": "b26242a799342245e1add0e2fe2d7f5833b9ac0603e13fe19ef5e7dd1f1ff2ec",
-    "size": 274565,
+  "https://dynonavionics.com/drawings/PDF/SV-AP-PANEL_Drawing_RevA.pdf": {
+    "sha256": "1ef54257fba6e58be57d59e14f1f0e942b75cad5a06d3964591c0bebd0316a53",
+    "size": 352147,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV-AP-PANEL.PDF",
-    "filename": "Customer%20Drawing%20-%20SV-AP-PANEL.PDF",
+    "local_path": "_downloads/Dynon Avionics/SV-AP-PANEL_Drawing_RevA.pdf",
+    "filename": "SV-AP-PANEL_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV-AP-PANEL.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-AP-PANEL_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/SV-AP-PANEL_Autopilot_Control_Panel_Horizontal_Sand_Filled_IGS.zip": {
@@ -11267,16 +11267,40 @@
     "final_url": "https://dynonavionics.com/downloads/SV-AP-PANEL_Autopilot_Control_Panel_Horizontal_Sand_Filled_IGS.zip",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - SV32-42-52 STANDARD OUTPUT ARM.PDF": {
-    "sha256": "7651d1784d1900a6da589d01b663641cdd44bd58330c77930ef06f3c72af3a0f",
-    "size": 145279,
+  "https://dynonavionics.com/drawings/PDF/SV32-42-52_Servo_Control_Arm_Drawing_RevA.pdf": {
+    "sha256": "098f0c9b97b9887741efbf74c090455024408c1d770d86a9ed41b6f926a377dd",
+    "size": 0,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20SV32-42-52%20STANDARD%20OUTPUT%20ARM.PDF",
-    "filename": "Customer%20Drawing%20-%20SV32-42-52%20STANDARD%20OUTPUT%20ARM.PDF",
+    "local_path": "",
+    "filename": "index.html",
+    "content_type": "text/html",
+    "status": "duplicate",
+    "final_url": "https://dynonavionics.com/",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV32-42-52_Servo_Capstan_Drawing_RevA.pdf": {
+    "sha256": "875eff0902a8e183498c350bf580a59a5ae815916486526d19181bc35371d369",
+    "size": 180118,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV32-42-52_Servo_Capstan_Drawing_RevA.pdf",
+    "filename": "SV32-42-52_Servo_Capstan_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20SV32-42-52%20STANDARD%20OUTPUT%20ARM.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV32-42-52_Servo_Capstan_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV-AP-TRIMAMP_Drawing_RevA.pdf": {
+    "sha256": "92cd46096084821ade1c497494d04392dfc1a6a05d409153f3517721e2ccee69",
+    "size": 138727,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV-AP-TRIMAMP_Drawing_RevA.pdf",
+    "filename": "SV-AP-TRIMAMP_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-AP-TRIMAMP_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/drawings/SV-BUTTON-LEVEL-Drawing.pdf": {
@@ -11291,52 +11315,52 @@
     "final_url": "https://dynonavionics.com/downloads/drawings/SV-BUTTON-LEVEL-Drawing.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - HEATED-PITOT-CONTROLLER.PDF": {
-    "sha256": "26aab7322f60defb27acd8790e296f0a2d0f2f522845553973c2307ec06afa77",
-    "size": 92838,
+  "https://dynonavionics.com/drawings/PDF/Heated_Pitot_Controller_Drawing_RevA.pdf": {
+    "sha256": "bf19b5ca11217e081a89c4c1048a9f7e74fe766f161a46b2fe3110c785c534e4",
+    "size": 96612,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20HEATED-PITOT-CONTROLLER.PDF",
-    "filename": "Customer%20Drawing%20-%20HEATED-PITOT-CONTROLLER.PDF",
+    "local_path": "_downloads/Dynon Avionics/Heated_Pitot_Controller_Drawing_RevA.pdf",
+    "filename": "Heated_Pitot_Controller_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20HEATED-PITOT-CONTROLLER.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/Heated_Pitot_Controller_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - L-SHAPED-PITOT-HEATED&UNHEATED.PDF": {
-    "sha256": "7c195bf2902ea21e59b6b5224a4b464ba5e07a1de321c6e3516f93866652cdfa",
-    "size": 100884,
+  "https://dynonavionics.com/drawings/PDF/L_Shaped_Pitot_Heated_Unheated_Drawing_RevA.pdf": {
+    "sha256": "6d6ace6009d364e4210dae4c018515efe7b6d11ca62e69843525d537508a4624",
+    "size": 85723,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20L-SHAPED-PITOT-HEATED&UNHEATED.PDF",
-    "filename": "Customer%20Drawing%20-%20L-SHAPED-PITOT-HEATED&UNHEATED.PDF",
+    "local_path": "_downloads/Dynon Avionics/L_Shaped_Pitot_Heated_Unheated_Drawing_RevA.pdf",
+    "filename": "L_Shaped_Pitot_Heated_Unheated_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20L-SHAPED-PITOT-HEATED&UNHEATED.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/L_Shaped_Pitot_Heated_Unheated_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - Boom Mount AOA Pitot.PDF": {
-    "sha256": "51bb8346c469a99da123a57d6fbe013fc83768d2e09da159b4f731bbb5458d23",
-    "size": 95782,
+  "https://dynonavionics.com/drawings/PDF/Boom_Mount_Pitot_Drawing_RevA.pdf": {
+    "sha256": "3688080f6af5968e689907de7fbc7ba07cc8c618002b41700ff328ead94a67ed",
+    "size": 81394,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20Boom%20Mount%20AOA%20Pitot.PDF",
-    "filename": "Customer%20Drawing%20-%20Boom%20Mount%20AOA%20Pitot.PDF",
+    "local_path": "_downloads/Dynon Avionics/Boom_Mount_Pitot_Drawing_RevA.pdf",
+    "filename": "Boom_Mount_Pitot_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20Boom%20Mount%20AOA%20Pitot.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/Boom_Mount_Pitot_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/drawings/PDF/CUSTOMER-DRAWING-D30-and-CUTOUT.pdf": {
-    "sha256": "cd2d621d641f8abef729065dd6623510a8b7a489dc3b5c8a5c7883e92e550622",
-    "size": 130663,
+  "https://dynonavionics.com/drawings/PDF/D30_Drawing_RevA.pdf": {
+    "sha256": "97e3b207729cd3a2ee32f7c22a2044261c13eff4bbc3fdf7d381284b4da8cc79",
+    "size": 264970,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/CUSTOMER-DRAWING-D30-and-CUTOUT.pdf",
-    "filename": "CUSTOMER-DRAWING-D30-and-CUTOUT.pdf",
+    "local_path": "_downloads/Dynon Avionics/D30_Drawing_RevA.pdf",
+    "filename": "D30_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/drawings/PDF/CUSTOMER-DRAWING-D30-and-CUTOUT.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/D30_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/drawings/PDF/CUSTOMER-DRAWING-D30-DOCKING-RING-MOUNTING-BRACKET.pdf": {
@@ -11351,16 +11375,16 @@
     "final_url": "https://dynonavionics.com/drawings/PDF/CUSTOMER-DRAWING-D30-DOCKING-RING-MOUNTING-BRACKET.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/downloads/PDF/Customer Drawing - Antenna Stick Transponder.PDF": {
-    "sha256": "a61abede3da908f8ec8a95eae562a3a4b467614e802830016ed8872fc749d137",
-    "size": 84154,
+  "https://dynonavionics.com/drawings/PDF/Transponder_Antenna_Rod_Type_Drawing_RevA.pdf": {
+    "sha256": "4010c2391083760c2840953d4a51192e3595046e0993bf056ffa265c73706274",
+    "size": 88031,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/Customer%20Drawing%20-%20Antenna%20Stick%20Transponder.PDF",
-    "filename": "Customer%20Drawing%20-%20Antenna%20Stick%20Transponder.PDF",
+    "local_path": "_downloads/Dynon Avionics/Transponder_Antenna_Rod_Type_Drawing_RevA.pdf",
+    "filename": "Transponder_Antenna_Rod_Type_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20Antenna%20Stick%20Transponder.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/Transponder_Antenna_Rod_Type_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/PDF/Customer Drawing - ADS-B Antenna Transponder.PDF": {
@@ -11375,6 +11399,30 @@
     "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20ADS-B%20Antenna%20Transponder.PDF",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
+  "https://dynonavionics.com/drawings/PDF/Panel_Mount_USB_Port_Drawing_RevA.pdf": {
+    "sha256": "9507376790271a846de347d4362f154bce359be9c3573a6de5489ba930a19725",
+    "size": 97288,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/Panel_Mount_USB_Port_Drawing_RevA.pdf",
+    "filename": "Panel_Mount_USB_Port_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/Panel_Mount_USB_Port_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
+  "https://dynonavionics.com/drawings/PDF/SV-NETWORK-HUB_Drawing_RevA.pdf": {
+    "sha256": "2837b92740e90f18194d15c0ae988c78bcd588d0b00a45fb7b0f71526aa3a9b1",
+    "size": 183305,
+    "group": "Dynon Avionics",
+    "manual_type": "Avionics Manual",
+    "local_path": "_downloads/Dynon Avionics/SV-NETWORK-HUB_Drawing_RevA.pdf",
+    "filename": "SV-NETWORK-HUB_Drawing_RevA.pdf",
+    "content_type": "application/pdf",
+    "status": "ok",
+    "final_url": "https://dynonavionics.com/drawings/PDF/SV-NETWORK-HUB_Drawing_RevA.pdf",
+    "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
+  },
   "https://dynonavionics.com/downloads/PDF/Customer Drawing - EFIS-D10A.PDF": {
     "sha256": "f81dfad11453dc311798e396a6aa14a3fb7ff6b2ec64fb3ee93265fd409e1999",
     "size": 174601,
@@ -11387,52 +11435,52 @@
     "final_url": "https://dynonavionics.com/downloads/PDF/Customer%20Drawing%20-%20EFIS-D10A.PDF",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/includes/guides/EFIS-D100.PDF": {
-    "sha256": "e3400c3aa0bb1f174ea745257c1eb3ab4ddfd2faa3c125b94e6489ea333ac502",
-    "size": 177954,
+  "https://dynonavionics.com/drawings/PDF/EFIS-D100_Drawing_RevA.pdf": {
+    "sha256": "1f8ce184567e6ea97a2e897aab3750772c1c5c5a50c9d2a764bcd3f5a2e74415",
+    "size": 402581,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/EFIS-D100.PDF",
-    "filename": "EFIS-D100.PDF",
+    "local_path": "_downloads/Dynon Avionics/EFIS-D100_Drawing_RevA.pdf",
+    "filename": "EFIS-D100_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/includes/guides/EFIS-D100.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/EFIS-D100_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/includes/guides/EMS-D120.PDF": {
-    "sha256": "0e290423ec2cc1d756a418861cd0d2debad94583cefef1e6e4ce8b553014d11b",
-    "size": 176327,
+  "https://dynonavionics.com/drawings/PDF/EMS-D120_Drawing_RevA.pdf": {
+    "sha256": "b10ff242935c4449610a592725e38364e05538ca006e6af49e20a1b8d14c84f0",
+    "size": 358861,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/EMS-D120.PDF",
-    "filename": "EMS-D120.PDF",
+    "local_path": "_downloads/Dynon Avionics/EMS-D120_Drawing_RevA.pdf",
+    "filename": "EMS-D120_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/includes/guides/EMS-D120.PDF",
+    "final_url": "https://dynonavionics.com/drawings/PDF/EMS-D120_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/includes/guides/FlightDEK-D180.pdf": {
-    "sha256": "602343393b5ab766f2c4b6a8694ed4a91e3f913abce63fae876979fd76be85f5",
-    "size": 190664,
+  "https://dynonavionics.com/drawings/PDF/FLIGHTDEK-D180_Drawing_RevA.pdf": {
+    "sha256": "95caf0e42490772b1bd0ede351131338a3a6826b4f82a749143d41f7d06506f9",
+    "size": 404000,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/FlightDEK-D180.pdf",
-    "filename": "FlightDEK-D180.pdf",
+    "local_path": "_downloads/Dynon Avionics/FLIGHTDEK-D180_Drawing_RevA.pdf",
+    "filename": "FLIGHTDEK-D180_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/includes/guides/FlightDEK-D180.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/FLIGHTDEK-D180_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
-  "https://dynonavionics.com/includes/guides/AP74_Mounting_Tray_Dimensions_Rev_C.pdf": {
-    "sha256": "cc04eb96d983a44627e1b2ad719543f4a0f3fff4b8a24484ff88ebfd3cedf954",
-    "size": 108553,
+  "https://dynonavionics.com/drawings/PDF/AP74_76_Mounting_Tray_Drawing_RevA.pdf": {
+    "sha256": "d0fb1e7bad3fe680c72454436de202d4408f4694a77f5d48475a1b17cb73d5a9",
+    "size": 291816,
     "group": "Dynon Avionics",
     "manual_type": "Avionics Manual",
-    "local_path": "_downloads/Dynon Avionics/AP74_Mounting_Tray_Dimensions_Rev_C.pdf",
-    "filename": "AP74_Mounting_Tray_Dimensions_Rev_C.pdf",
+    "local_path": "_downloads/Dynon Avionics/AP74_76_Mounting_Tray_Drawing_RevA.pdf",
+    "filename": "AP74_76_Mounting_Tray_Drawing_RevA.pdf",
     "content_type": "application/pdf",
     "status": "ok",
-    "final_url": "https://dynonavionics.com/includes/guides/AP74_Mounting_Tray_Dimensions_Rev_C.pdf",
+    "final_url": "https://dynonavionics.com/drawings/PDF/AP74_76_Mounting_Tray_Drawing_RevA.pdf",
     "discovered_from": "https://dynonavionics.com/drawings-cad-models.php"
   },
   "https://dynonavionics.com/downloads/102051-000-RevF-Cust-Doc-Cutout-Template-SV-COM-PANEL.pdf": {
